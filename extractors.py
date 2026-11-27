@@ -1,0 +1,9 @@
+#https://github.com/negintaji/Contact-Extractor.git
+
+import re
+
+def extract_emails(text):
+    pattern = r'[a-zA-Z0-9_%+-]+(?:\.[a-zA-Z0-9_%+-]+)*@[a-zA-Z0-9-]+(?:\.[a-zA-Z0-9-]+)+'
+
+    emails = re.findall(pattern,text)
+    return emails
